@@ -1,0 +1,90 @@
+{
+  "split": "official test",
+  "n": 9583,
+  "answerable": 7799,
+  "unanswerable": 1784,
+  "metrics": {
+    "Original XLM-R": {
+      "EM": 0.3013670040697068,
+      "F1": 0.5807473241261999,
+      "ROUGE-2": 0.44484740727022043,
+      "ROUGE-L": 0.5803846317653885,
+      "HasAns_EM": 0.2920887293242723,
+      "HasAns_F1": 0.6353765363638126,
+      "HasAns_ROUGE-2": 0.4683898838146585,
+      "HasAns_ROUGE-L": 0.6349308791136963,
+      "NoAns_recall": 0.3419282511210762,
+      "NoAns_precision": 0.7367149758454107,
+      "n": 9583.0
+    },
+    "Original + threshold": {
+      "EM": 0.31576750495669414,
+      "F1": 0.5883134944633079,
+      "ROUGE-2": 0.45490927730586717,
+      "ROUGE-L": 0.5879797567646556,
+      "HasAns_EM": 0.28503654314655724,
+      "HasAns_F1": 0.6199266851444902,
+      "HasAns_ROUGE-2": 0.45600661679986215,
+      "HasAns_ROUGE-L": 0.6195166058566093,
+      "NoAns_recall": 0.4501121076233184,
+      "NoAns_precision": 0.6571194762684124,
+      "n": 9583.0
+    },
+    "Fine-tuned XLM-R": {
+      "EM": 0.4335802984451633,
+      "F1": 0.663502929356416,
+      "ROUGE-2": 0.5760795677479054,
+      "ROUGE-L": 0.6629814947921672,
+      "HasAns_EM": 0.4209514040261572,
+      "HasAns_F1": 0.703468210286259,
+      "HasAns_ROUGE-2": 0.5960469929129601,
+      "HasAns_ROUGE-L": 0.7028274989861953,
+      "NoAns_recall": 0.48878923766816146,
+      "NoAns_precision": 0.7100977198697068,
+      "n": 9583.0
+    },
+    "Fine-tuned + threshold": {
+      "EM": 0.44474590420536364,
+      "F1": 0.6656783249453795,
+      "ROUGE-2": 0.5810914704137592,
+      "ROUGE-L": 0.6651738363440225,
+      "HasAns_EM": 0.40966790614181303,
+      "HasAns_F1": 0.6811380161497078,
+      "HasAns_ROUGE-2": 0.5772021491184837,
+      "HasAns_ROUGE-L": 0.6805181271553747,
+      "NoAns_recall": 0.5980941704035875,
+      "NoAns_precision": 0.6164067013287118,
+      "n": 9583.0
+    },
+    "Fine-tuned + margin-only verifier": {
+      "EM": 0.44422414692684964,
+      "F1": 0.6666132591484247,
+      "ROUGE-2": 0.5817722036235277,
+      "ROUGE-L": 0.6660971759408786,
+      "HasAns_EM": 0.4117194512116938,
+      "HasAns_F1": 0.6849794669084953,
+      "HasAns_ROUGE-2": 0.5807312510994057,
+      "HasAns_ROUGE-L": 0.6843453310733992,
+      "NoAns_recall": 0.5863228699551569,
+      "NoAns_precision": 0.6289837642814191,
+      "n": 9583.0
+    },
+    "Fine-tuned + verifier": {
+      "EM": 0.44485025566106645,
+      "F1": 0.6699590486566904,
+      "ROUGE-2": 0.5878083038298594,
+      "ROUGE-L": 0.669424925258445,
+      "HasAns_EM": 0.40710347480446213,
+      "HasAns_F1": 0.6837052908420392,
+      "HasAns_ROUGE-2": 0.5827627869728869,
+      "HasAns_ROUGE-L": 0.6830489881717757,
+      "NoAns_recall": 0.6098654708520179,
+      "NoAns_precision": 0.6499402628434886,
+      "n": 9583.0
+    }
+  },
+  "primary_comparison": "Fine-tuned + threshold vs Original XLM-R",
+  "primary_metric": "F1",
+  "thresholds_were_frozen_before_test": true,
+  "test_used_for_tuning": false
+}
